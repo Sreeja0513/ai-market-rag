@@ -1,0 +1,5 @@
+{
+  "IDBI.NS": { "price": 72.5, "change": -1.2 },
+  "ADANIENT.NS": { "price": 3100, "change": 1.5 },
+  "^NSEI": { "price": 22500, "change": 0.1 }
+}

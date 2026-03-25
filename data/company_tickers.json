@@ -1,0 +1,11 @@
+{
+    "Reliance": "RELIANCE.NS",
+    "TCS": "TCS.NS",
+    "Infosys": "INFY.NS",
+    "HDFC Bank": "HDFCBANK.NS",
+    "ICICI Bank": "ICICIBANK.NS",
+    "Adani": "ADANIENT.NS",
+    "Wipro": "WIPRO.NS",
+    "Nifty": "^NSEI",
+    "Sensex": "^BSESN"
+}
