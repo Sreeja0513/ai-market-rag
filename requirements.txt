@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+yfinance
+pandas
+numpy
+scikit-learn
+nltk
+openai
+sentence-transformers
+faiss-cpu
+python-dotenv
+httpx
